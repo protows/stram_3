@@ -1,10 +1,11 @@
-https://github.com/practicetasks/java_tasks/blob/main/functional_style/task_4/README.md
+//https://github.com/practicetasks/java_tasks/blob/main/functional_style/task_4/README.md
 
 package stream.v2.stream_v4;
 import java.util.List;
 import java.util.Arrays;
 import java.util.Collection;
 import java.util.Set;
+import java.util.stream.Collectors;
 public class CandyStore_10 {
     public static void main(String[] args) {
         Candy candy1 = new Candy("Рахат", "Рахат", 140, 4, Set.of("Рафаэлло", "Қарақұм"));
@@ -19,15 +20,17 @@ public class CandyStore_10 {
         Arrays.stream(candies)
                 .peek(Candy::printNameWithPrice)
                 .forEach(/* вставьте код здесь*/
-        c -> System.out::println);
+         System.out::println);
+            //.collect(Collectors.toList());
+            
 
         System.out.println("Сортировка по цене");
         Arrays.sort(candies, /* вставьте код здесь*/ Candy::compareByPrice);
         Arrays.stream(candies)
                 .peek(Candy::printNameWithPrice)
                 .forEach(/* вставьте код здесь*/
-        c -> System.out::println
-        );
+        System.out::println);
+                
         
     }
 }
