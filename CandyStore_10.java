@@ -20,7 +20,7 @@ public class CandyStore_10 {
         Arrays.stream(candies)
                
                 .forEach(/* вставьте код здесь*/
-         c->c.printNameWithPrice());
+         Candy::printNameWithPrice);
             //.collect(Collectors.toList());
             
 
@@ -28,7 +28,7 @@ public class CandyStore_10 {
         Arrays.sort(candies, /* вставьте код здесь*/ Candy::compareByPrice);
         Arrays.stream(candies)
                 .forEach(/* вставьте код здесь*/
-        c->c.printNameWithPrice());
+        Candy::printNameWithPrice);
                 
         
     }
