@@ -1,3 +1,5 @@
+https://github.com/practicetasks/java_tasks/blob/main/functional_style/task_4/README.md
+
 package stream.v2.stream_v4;
 import java.util.List;
 import java.util.Arrays;
@@ -14,15 +16,19 @@ public class CandyStore_10 {
 
         System.out.println("Сортировка по имени");
         Arrays.sort(candies, Candy::compareByName);
-        Arrays.stream(candies).forEach(/* вставьте код здесь*/
-        c -> System.out.println(c)
-        );
+        Arrays.stream(candies)
+                .peek(Candy::printNameWithPrice)
+                .forEach(/* вставьте код здесь*/
+        c -> System.out::println);
 
         System.out.println("Сортировка по цене");
         Arrays.sort(candies, /* вставьте код здесь*/ Candy::compareByPrice);
-        Arrays.stream(candies).forEach(/* вставьте код здесь*/
-        c -> System.out.println(c)
+        Arrays.stream(candies)
+                .peek(Candy::printNameWithPrice)
+                .forEach(/* вставьте код здесь*/
+        c -> System.out::println
         );
+        
     }
 }
 class Candy {
@@ -56,6 +62,7 @@ class Candy {
         System.out.println(name + " - " + price);
 
     }
+    
 
     @Override
     public String toString() {
