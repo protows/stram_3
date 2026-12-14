@@ -18,18 +18,17 @@ public class CandyStore_10 {
         System.out.println("Сортировка по имени");
         Arrays.sort(candies, Candy::compareByName);
         Arrays.stream(candies)
-                .peek(Candy::printNameWithPrice)
+               
                 .forEach(/* вставьте код здесь*/
-         System.out::println);
+         c->c.printNameWithPrice());
             //.collect(Collectors.toList());
             
 
         System.out.println("Сортировка по цене");
         Arrays.sort(candies, /* вставьте код здесь*/ Candy::compareByPrice);
         Arrays.stream(candies)
-                .peek(Candy::printNameWithPrice)
                 .forEach(/* вставьте код здесь*/
-        System.out::println);
+        c->c.printNameWithPrice());
                 
         
     }
